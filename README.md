@@ -27,7 +27,7 @@
 
 ## Визуализация
 ![Прогноз vs Факт](path/to/your/plot.png)
-![ACF/PACF](path/to/your/acf_pacf.png)
+![ACF/PACF](acf.png)
 
 ## Что можно улучшить
 - Добавить лаговые признаки (lag_7, lag_14) и скользящие средние
